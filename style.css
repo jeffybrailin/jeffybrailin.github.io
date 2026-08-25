@@ -128,6 +128,7 @@ img { max-width: 100%; display: block; }
 .menu-link:nth-child(2) .menu-text { transition-delay: 0.1s; }
 .menu-link:nth-child(3) .menu-text { transition-delay: 0.15s; }
 .menu-link:nth-child(4) .menu-text { transition-delay: 0.2s; }
+.menu-link:nth-child(5) .menu-text { transition-delay: 0.25s; }
 
 .menu-footer {
   display: flex; gap: 32px;
@@ -656,4 +657,117 @@ img { max-width: 100%; display: block; }
   .home-subtitle { font-size: 10px; }
   .about-img { max-width: 220px; }
   .skills-marquee { font-size: 10px; }
+}
+
+/* ============================================================
+   CERTIFICATIONS PAGE
+============================================================ */
+.page-certifications .page-inner { padding-top: 48px; }
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.cert-card {
+  position: relative;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: hidden;
+  transition: border-color 0.35s, transform 0.3s, box-shadow 0.35s;
+  cursor: default;
+}
+.cert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5);
+}
+
+/* Brand-specific hover borders */
+.cert-card:not([class*='cert-aws']):not([class*='cert-ms']):not([class*='cert-gcp']):not([class*='cert-rh']):hover { border-color: rgba(99,102,241,0.5); }
+.cert-card.cert-aws:hover { border-color: rgba(255,153,0,0.5); }
+.cert-card.cert-ms:hover  { border-color: rgba(0,164,239,0.5); }
+.cert-card.cert-gcp:hover { border-color: rgba(66,133,244,0.5); }
+.cert-card.cert-rh:hover  { border-color: rgba(238,0,0,0.5); }
+
+/* Glow blob in the bottom-right corner */
+.cert-glow {
+  position: absolute; bottom: -40px; right: -40px;
+  width: 120px; height: 120px; border-radius: 50%;
+  opacity: 0; transition: opacity 0.4s;
+  pointer-events: none; filter: blur(40px);
+  background: rgba(99,102,241,0.4);
+}
+.cert-card:hover .cert-glow { opacity: 1; }
+.cert-glow-aws { background: rgba(255,153,0,0.45); }
+.cert-glow-ms  { background: rgba(0,164,239,0.35); }
+.cert-glow-gcp { background: rgba(66,133,244,0.35); }
+.cert-glow-rh  { background: rgba(238,0,0,0.35); }
+
+/* Top row: logo + year */
+.cert-badge {
+  display: flex; align-items: center; justify-content: space-between;
+}
+
+.cert-logo {
+  display: flex; align-items: center; justify-content: center;
+  min-width: 52px; height: 40px;
+  border-radius: 10px;
+  font-weight: 800; font-size: 14px; letter-spacing: 0.05em;
+}
+
+/* Brand logo backgrounds */
+.aws-logo { background: transparent; }
+.ibm-logo { background: #1F70C1; color: #fff; font-size: 16px; width: 52px; }
+.ms-logo  { background: transparent; width: 40px; height: 40px; }
+.gcp-logo { background: transparent; width: 36px; height: 36px; }
+.rh-logo  { background: #EE0000; color: #fff; font-size: 14px; width: 44px; height: 40px; border-radius: 8px; }
+
+.cert-year {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--muted);
+  background: rgba(255,255,255,0.05);
+  padding: 4px 10px; border-radius: 50px;
+  border: 1px solid var(--border);
+}
+
+/* Bottom info */
+.cert-info { display: flex; flex-direction: column; gap: 6px; }
+.cert-name {
+  font-family: var(--font-serif);
+  font-size: 1.05rem; font-weight: 400;
+  color: var(--cream); line-height: 1.35;
+}
+.cert-issuer {
+  font-size: 12px; color: var(--muted);
+  letter-spacing: 0.03em;
+}
+.cert-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.cert-tag {
+  font-size: 10px; padding: 3px 10px; border-radius: 50px;
+  border: 1px solid var(--border); color: var(--muted);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  background: rgba(255,255,255,0.03);
+}
+
+/* AWS card special top accent bar */
+.cert-card.cert-aws::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, #FF9900, #FFB84D);
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .certs-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .cert-card { padding: 18px 18px; }
+  .cert-name { font-size: 0.95rem; }
 }

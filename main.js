@@ -110,7 +110,7 @@ document.addEventListener('keydown', e => {
 });
 
 // ---- SCROLL ARROW ----
-const pageOrder = ['home', 'about', 'portfolio', 'contact'];
+const pageOrder = ['home', 'about', 'portfolio', 'certifications', 'contact'];
 const scrollArrow = document.getElementById('scroll-arrow');
 
 function updateArrow() {
