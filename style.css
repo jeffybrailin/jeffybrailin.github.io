@@ -291,8 +291,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-top: 26px;
 }
 .hero-avatar {
-  width: 150px;
-  height: 200px;
+  width: 180px;
+  height: 240px;
   aspect-ratio: 3 / 4;
   display: block;
   margin: 0 auto 18px;
