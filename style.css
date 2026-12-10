@@ -291,17 +291,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-top: 26px;
 }
 .hero-avatar {
-  width: 128px;
-  height: 128px;
+  width: 156px;
+  height: 156px;
   aspect-ratio: 1;
   display: block;
   margin: 0 auto 18px;
-  border-radius: 50%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center center;
   border: 4px solid #fff;
+  border-radius: 12px;
   box-shadow: 0 0 0 3px var(--teal), 0 10px 24px rgba(28, 25, 21, 0.16);
-  background: #fff;
+  background: #1a1a1a;
 }
 
 section[id] { scroll-margin-top: 88px; }
@@ -382,20 +382,20 @@ section[id] { scroll-margin-top: 88px; }
   display: block;
   position: relative;
   width: 100%;
-  aspect-ratio: 3 / 4;
   overflow: hidden;
-  background: #e8e2d6;
+  background: #1a1a1a;
 }
+.polaroid.talk .shot { aspect-ratio: 3 / 4; }
+.polaroid.portrait .shot { aspect-ratio: 1 / 1; }
 .shot img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   max-width: none;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center center;
 }
-.polaroid.portrait .shot img { object-position: center top; }
 .polaroid figcaption {
   font-family: var(--hand);
   font-size: 1.25rem;
