@@ -1,216 +1,121 @@
-/* ================================================
-   JEFFY BRAILIN — PORTFOLIO MAIN.JS
-   SPA Router + Animations
-   ================================================ */
+(function () {
+  var root = document.documentElement;
+  root.classList.add("js");
 
-// ---- STATE ----
-let currentPage = 'home';
-let isTransitioning = false;
-const body = document.body;
-const pagesWrap = document.getElementById('pages-wrap');
+  var nav = document.querySelector(".nav");
+  var toggle = document.querySelector(".nav-toggle");
+  var menu = document.querySelector(".nav-links");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// ---- PAGE NAVIGATION ----
-function navigateTo(pageId) {
-  if (pageId === currentPage || isTransitioning) return;
-
-  isTransitioning = true;
-  closeMenu();
-
-  const layers = document.querySelectorAll('.transition-layer');
-
-  // Phase 1: layers slide in
-  body.classList.add('transitioning');
-  layers.forEach((l, i) => {
-    l.style.transition = `transform 0.35s cubic-bezier(0.77,0,0.175,1) ${i * 0.05}s`;
-    l.style.transformOrigin = 'left';
-    l.style.transform = 'scaleX(1)';
-  });
-
-  setTimeout(() => {
-    // Switch pages
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-    const next = document.getElementById('page-' + pageId);
-    if (next) next.classList.add('active');
-    currentPage = pageId;
-
-    // Update scroll arrow
-    updateArrow();
-
-    // Update nav dots
-    document.querySelectorAll('.dot').forEach(d => d.classList.toggle('active', d.dataset.page === pageId));
-
-    // Scroll next page to top
-    if (next) next.scrollTop = 0;
-
-    // Trigger page-specific animations
-    setTimeout(() => triggerPageAnimations(pageId), 100);
-
-    // Phase 2: layers slide out
-    layers.forEach((l, i) => {
-      l.style.transition = `transform 0.35s cubic-bezier(0.77,0,0.175,1) ${i * 0.05}s`;
-      l.style.transformOrigin = 'right';
-      l.style.transform = 'scaleX(0)';
+  if (toggle && nav && menu) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
-
-    setTimeout(() => {
-      body.classList.remove('transitioning');
-      layers.forEach(l => {
-        l.style.transform = '';
-        l.style.transformOrigin = '';
+    menu.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
       });
-      isTransitioning = false;
-    }, 450);
-
-  }, 420);
-}
-
-function triggerPageAnimations(pageId) {
-  if (pageId === 'about') {
-    animateSkillBars();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
   }
-  if (pageId === 'contact') {
-    startContactTyped();
+
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var sections = links
+    .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+    .filter(Boolean);
+
+  function spy() {
+    if (!sections.length) return;
+    var mark = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function (section) {
+      if (section.offsetTop <= mark) current = section;
+    });
+    var id = "#" + current.id;
+    links.forEach(function (link) {
+      link.classList.toggle("is-active", link.getAttribute("href") === id);
+    });
   }
-}
 
-// ---- CLICK HANDLERS ----
-document.querySelectorAll('[data-page]').forEach(el => {
-  el.addEventListener('click', (e) => {
-    e.preventDefault();
-    const page = el.dataset.page;
-    if (page) navigateTo(page);
-  });
-});
+  spy();
+  window.addEventListener("scroll", spy, { passive: true });
 
-// ---- HAMBURGER MENU ----
-const hamburger = document.getElementById('hamburger');
-const menuOverlay = document.getElementById('menu-overlay');
-let menuOpen = false;
-
-function openMenu() {
-  menuOpen = true;
-  hamburger.classList.add('open');
-  menuOverlay.classList.add('open');
-}
-
-function closeMenu() {
-  if (!menuOpen) return;
-  menuOpen = false;
-  hamburger.classList.remove('open');
-  menuOverlay.classList.remove('open');
-}
-
-hamburger.addEventListener('click', () => {
-  if (menuOpen) closeMenu(); else openMenu();
-});
-
-// Close menu on Escape
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeMenu();
-});
-
-// ---- SCROLL ARROW ----
-const pageOrder = ['home', 'about', 'portfolio', 'certifications', 'contact'];
-const scrollArrow = document.getElementById('scroll-arrow');
-
-function updateArrow() {
-  if (!scrollArrow) return;
-  const idx = pageOrder.indexOf(currentPage);
-  if (idx >= pageOrder.length - 1) {
-    scrollArrow.classList.add('hidden');
-  } else {
-    scrollArrow.classList.remove('hidden');
+  if (!reduce) {
+    var revealables = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-in");
+          revealObserver.unobserve(entry.target);
+        });
+      }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+      revealables.forEach(function (el) { revealObserver.observe(el); });
+    } else {
+      revealables.forEach(function (el) { el.classList.add("is-in"); });
+    }
   }
-}
 
-if (scrollArrow) {
-  scrollArrow.addEventListener('click', () => {
-    const idx = pageOrder.indexOf(currentPage);
-    if (idx < pageOrder.length - 1) navigateTo(pageOrder[idx + 1]);
-  });
-}
+  var notes = Array.prototype.slice.call(document.querySelectorAll(".note"));
+  var dots = Array.prototype.slice.call(document.querySelectorAll(".note-dot"));
+  var region = document.querySelector(".notes");
+  if (!notes.length || !region) return;
 
-// ---- SKILL BARS (About page) ----
-let skillsBarsAnimated = false;
-function animateSkillBars() {
-  if (skillsBarsAnimated) return;
-  skillsBarsAnimated = true;
-  document.querySelectorAll('.skill-prog').forEach(bar => {
-    const w = bar.dataset.w + '%';
-    bar.style.width = '0';
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => { bar.style.width = w; });
+  var index = 0;
+  var timer = 0;
+
+  function show(next) {
+    index = (next + notes.length) % notes.length;
+    notes.forEach(function (note, i) {
+      var on = i === index;
+      note.classList.toggle("is-active", on);
+      note.setAttribute("aria-hidden", on ? "false" : "true");
+    });
+    dots.forEach(function (dot, i) {
+      var on = i === index;
+      dot.classList.toggle("is-active", on);
+      dot.setAttribute("aria-current", on ? "true" : "false");
+    });
+  }
+
+  function stop() {
+    if (timer) window.clearInterval(timer);
+    timer = 0;
+  }
+
+  function start() {
+    if (reduce) return;
+    stop();
+    timer = window.setInterval(function () { show(index + 1); }, 7200);
+  }
+
+  var prev = region.querySelector("[data-note='prev']");
+  var nextBtn = region.querySelector("[data-note='next']");
+  if (prev) prev.addEventListener("click", function () { show(index - 1); start(); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { show(index + 1); start(); });
+  dots.forEach(function (dot) {
+    dot.addEventListener("click", function () {
+      show(Number(dot.getAttribute("data-index")));
+      start();
     });
   });
-}
 
-// ---- CONTACT TYPING ANIMATION ----
-const contactTyped = document.getElementById('contact-typed');
-const contactWords = ['internships.', 'full-time roles.', 'research collaborations.', 'freelance projects.', 'hackathons.'];
-let ctIdx = 0, ctChar = 0, ctDeleting = false, ctStarted = false;
-
-function startContactTyped() {
-  if (ctStarted || !contactTyped) return;
-  ctStarted = true;
-  typeContact();
-}
-
-function typeContact() {
-  if (!contactTyped) return;
-  const word = contactWords[ctIdx];
-  if (!ctDeleting) {
-    ctChar++;
-    contactTyped.textContent = word.substring(0, ctChar);
-    if (ctChar === word.length) { ctDeleting = true; setTimeout(typeContact, 1800); return; }
-  } else {
-    ctChar--;
-    contactTyped.textContent = word.substring(0, ctChar);
-    if (ctChar === 0) { ctDeleting = false; ctIdx = (ctIdx + 1) % contactWords.length; setTimeout(typeContact, 400); return; }
-  }
-  setTimeout(typeContact, ctDeleting ? 50 : 80);
-}
-
-// ---- CONTACT FORM ----
-const form = document.getElementById('contact-form');
-if (form) {
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const btn = document.getElementById('submit-btn');
-    const success = document.getElementById('form-success');
-    btn.querySelector('span').textContent = 'Sending...';
-    btn.disabled = true;
-    setTimeout(() => {
-      btn.querySelector('span').textContent = 'Send Message';
-      btn.disabled = false;
-      success.style.display = 'block';
-      form.reset();
-      setTimeout(() => { success.style.display = 'none'; }, 5000);
-    }, 1200);
+  region.addEventListener("mouseenter", stop);
+  region.addEventListener("mouseleave", start);
+  region.addEventListener("focusin", stop);
+  region.addEventListener("focusout", start);
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) stop();
+    else start();
   });
-}
 
-// ---- HOME PAGE PARALLAX on hero right ----
-const heroWrap = document.getElementById('hero-canvas-wrap');
-document.addEventListener('mousemove', e => {
-  if (currentPage !== 'home' || !heroWrap) return;
-  const x = (e.clientX / window.innerWidth - 0.5) * 20;
-  const y = (e.clientY / window.innerHeight - 0.5) * 20;
-  heroWrap.style.transform = `translate(${x}px, ${y}px)`;
-});
-
-// ---- KEYBOARD NAV ----
-document.addEventListener('keydown', e => {
-  if (menuOpen) return;
-  const idx = pageOrder.indexOf(currentPage);
-  if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
-    if (idx < pageOrder.length - 1) navigateTo(pageOrder[idx + 1]);
-  } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
-    if (idx > 0) navigateTo(pageOrder[idx - 1]);
-  }
-});
-
-// ---- INIT ----
-(function init() {
-  document.getElementById('page-home').classList.add('active');
-  updateArrow();
+  show(0);
+  start();
 })();

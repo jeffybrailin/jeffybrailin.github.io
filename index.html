@@ -1,640 +1,555 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeffy Brailin | ML Engineer & Quantum Computing</title>
-    <meta name="description" content="Jeffy Brailin — ML systems, LLM applications, and quantum computing. Targeting top-tier product companies.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeffy Brailin | AI, Multi-Agent Systems & Full-Stack</title>
+  <meta name="description" content="Jeffy Brailin is a final-year Computer Science Engineering student in Chennai building multi-agent RAG systems, NLP research, full-stack products, and cloud infrastructure.">
+  <meta name="author" content="Jeffy Brailin">
+  <link rel="canonical" href="https://jeffybrailin.github.io/">
+  <meta property="og:title" content="Jeffy Brailin | AI, Multi-Agent Systems & Full-Stack">
+  <meta property="og:description" content="Final-year CSE student in Chennai. Multi-agent systems, NLP, full-stack, quantum, and cloud. Open to internships and 2027 graduate roles.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jeffybrailin.github.io/">
+  <meta property="og:image" content="https://jeffybrailin.github.io/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f0e8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Inter:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jeffy Brailin",
+    "url": "https://jeffybrailin.github.io/",
+    "email": "mailto:jeffybrailin@gmail.com",
+    "telephone": "+91-8072700885",
+    "jobTitle": "Final-Year Computer Science Engineering Student",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chennai",
+      "addressCountry": "IN"
+    },
+    "alumniOf": "Saveetha Engineering College",
+    "sameAs": [
+      "https://github.com/jeffybrailin",
+      "https://linkedin.com/in/jeffy-brailin"
+    ]
+  }
+  </script>
 </head>
-<body>
+<body class="site">
+  <a class="skip" href="#main">Skip to content</a>
 
-<!-- ====== NAVBAR ====== -->
-<nav class="navbar" id="navbar">
-    <div class="nav-logo">
-        <a href="#" class="logo-link" data-page="home">
-            <span class="logo-jb">JB</span>
-        </a>
+  <header class="nav" id="top">
+    <a class="brand" href="#home" aria-label="Jeffy Brailin, home">JB</a>
+    <nav class="nav-links" id="site-nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn" href="https://github.com/jeffybrailin" target="_blank" rel="noopener noreferrer me" aria-label="GitHub">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 4.77c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://linkedin.com/in/jeffy-brailin" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.05c.53-1 1.84-2.1 3.79-2.1 4.05 0 4.8 2.67 4.8 6.14V24h-4v-7.7c0-1.84-.03-4.2-2.56-4.2-2.56 0-2.95 2-2.95 4.06V24h-4V8.5z"/></svg>
+      </a>
+      <a class="btn btn-light" href="resume.html">Resume</a>
+      <a class="btn btn-dark" href="#contact">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </header>
 
-    <div class="nav-social">
-        <a href="https://github.com/jeffybrailin" target="_blank">GitHub</a>
-        <a href="https://linkedin.com/in/jeffy-brailin" target="_blank">LinkedIn</a>
-    </div>
-
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span>
-    </button>
-</nav>
-
-<!-- ====== MENU OVERLAY ====== -->
-<div class="menu-overlay" id="menu-overlay">
-    <div class="menu-inner">
-        <nav class="menu-nav">
-            <a href="#" class="menu-link" data-page="home">
-                <span class="menu-num">01</span>
-                <span class="menu-text">Homepage</span>
-            </a>
-            <a href="#" class="menu-link" data-page="about">
-                <span class="menu-num">02</span>
-                <span class="menu-text">About</span>
-            </a>
-            <a href="#" class="menu-link" data-page="portfolio">
-                <span class="menu-num">03</span>
-                <span class="menu-text">Portfolio</span>
-            </a>
-            <a href="#" class="menu-link" data-page="certifications">
-                <span class="menu-num">04</span>
-                <span class="menu-text">Certifications</span>
-            </a>
-            <a href="#" class="menu-link" data-page="contact">
-                <span class="menu-num">05</span>
-                <span class="menu-text">Contact</span>
-            </a>
-        </nav>
-        <div class="menu-footer">
-            <a href="https://github.com/jeffybrailin" target="_blank">GitHub</a>
-            <a href="https://linkedin.com/in/jeffy-brailin" target="_blank">LinkedIn</a>
-            <a href="mailto:jeffybrailin@gmail.com">Email</a>
-            <a href="tel:+918072700885">Phone</a>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="hero-stage">
+        <span class="flank flank-left"><img src="profile.jpg" width="768" height="1024" alt="Jeffy Brailin presenting semiconductor fabrication work at a podium"></span>
+        <span class="flank flank-right"><img src="about-profile.png" width="640" height="640" alt="Portrait of Jeffy Brailin"></span>
+        <p class="kicker hero-hello">hello, I'm</p>
+        <div class="name-frame">
+          <h1 class="display name" id="hero-name">Jeffy<br>Brailin</h1>
         </div>
-    </div>
-</div>
+        <ul class="pills" aria-label="Roles">
+          <li class="pill">Final-year CSE</li>
+          <li class="pill">AI &amp; multi-agent</li>
+          <li class="pill">Full-stack &amp; cloud</li>
+          <li class="pill">Research that ships</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to internships, research, and 2027 graduate roles</p>
+        <p class="status">Chennai · software engineering, AI/ML, full-stack, and cloud · hybrid, on-site, or remote</p>
+        <p class="lede">I turn research and complex ideas into practical, production-ready systems.</p>
+        <div class="hero-cta">
+          <a class="btn btn-dark" href="#contact">Contact</a>
+          <a class="btn btn-yellow" href="resume.html">View resume</a>
+          <a class="btn btn-light" href="#projects">Explore projects</a>
+        </div>
+      </div>
+    </section>
 
-<!-- ====== PAGE TRANSITIONS ====== -->
-<div class="transition-layer layer-1"></div>
-<div class="transition-layer layer-2"></div>
-<div class="transition-layer layer-3"></div>
+    <section class="strip" aria-labelledby="recognition-title">
+      <div class="wrap">
+        <div class="strip-head">
+          <h2 class="kicker" id="recognition-title">Recognition</h2>
+          <a href="#certifications">All credentials</a>
+        </div>
+        <ul class="milestones">
+          <li class="milestone">
+            <strong>Finalist</strong>
+            <span>Thiran 2026 AI Agentathon</span>
+          </li>
+          <li class="milestone">
+            <strong>IBM Datathon contributor</strong>
+            <span>Bharat Score — multi-channel credit scoring</span>
+          </li>
+          <li class="milestone">
+            <strong>Certificate of Excellence</strong>
+            <span>Semiconductor Fabrication &amp; Characterization · CEPAN, CeNSE, IISc Bangalore</span>
+          </li>
+        </ul>
+        <ul class="cred-row" aria-label="Certificates">
+          <li>AWS Certified Cloud Practitioner <em>Aug 2026</em></li>
+          <li>Microsoft AI/ML Professional Certificate <em>Apr 2026</em></li>
+          <li>IBM Machine Learning Professional Certificate <em>Aug 2025</em></li>
+          <li>Red Hat System Administration II · RH134 <em>Oct 2025</em></li>
+          <li>Google Cloud Skills Boost · Vertex AI Studio &amp; Multimodal RAG <em>Oct 2025</em></li>
+        </ul>
+      </div>
+    </section>
 
-<!-- ====== PAGES CONTAINER ====== -->
-<main class="pages-wrap" id="pages-wrap">
-
-    <!-- =========== HOME PAGE =========== -->
-    <div class="page page-home active" id="page-home">
-        <div class="home-layout">
-            <div class="home-left">
-                <div class="home-subtitle">Full-Stack &amp; AI Engineer</div>
-                <h1 class="home-name">Jeffy<br>Brailin</h1>
-                <div class="home-cta">
-                    <a href="#" class="btn-primary" data-page="portfolio">See My Work</a>
-                    <a href="#" class="btn-ghost" data-page="contact">Hire Me</a>
-                </div>
-                <div class="home-socials">
-                    <a href="https://github.com/jeffybrailin" target="_blank">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        GitHub
-                    </a>
-                    <a href="https://linkedin.com/in/jeffy-brailin" target="_blank">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-                        LinkedIn
-                    </a>
-                    <a href="mailto:jeffybrailin@gmail.com">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                        Mail
-                    </a>
-                </div>
-            </div>
-            <div class="home-right">
-                <!-- Animated hero visual -->
-                <div class="hero-canvas-wrap" id="hero-canvas-wrap">
-                    <div class="hero-blob-container">
-                        <div class="hero-blob"></div>
-                        <div class="hero-rings">
-                            <div class="h-ring r1"></div>
-                            <div class="h-ring r2"></div>
-                            <div class="h-ring r3"></div>
-                        </div>
-                        <div class="hero-profile">
-                            <img src="profile.jpg" alt="Jeffy Brailin" class="hero-avatar" onerror="this.style.display='none';this.parentElement.querySelector('.hero-initials').style.display='flex'">
-                            <div class="hero-initials" style="display:none">JB</div>
-                        </div>
-                        <div class="hero-floating-chips">
-                            <span class="chip chip-1">Python</span>
-                            <span class="chip chip-2">Qiskit</span>
-                            <span class="chip chip-3">LLM</span>
-                            <span class="chip chip-4">React</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="about" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <figure class="polaroid talk">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="profile.jpg" width="768" height="1024" alt="Jeffy Brailin at the podium during a fabrication and characterization presentation">
+            <figcaption>CeNSE · IISc Bangalore</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="kicker">about me</p>
+            <h2 class="approach">how I build</h2>
+            <p class="hand-copy">I stay with a problem until the model, the data path, and the interface agree. A hackathon prototype, a paper result, or a cloud lab only counts when someone else can run it.</p>
+            <p class="plain">I'm a final-year Computer Science Engineering student at Saveetha Engineering College in Chennai (2023–2027). The work spans Python, machine learning, NLP, multi-agent RAG, full-stack web, quantum computing, and cloud infrastructure.</p>
+          </div>
+          <figure class="polaroid portrait">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="about-profile.png" width="640" height="640" alt="Jeffy Brailin" loading="lazy">
+            <figcaption>Saveetha Engineering College</figcaption>
+          </figure>
         </div>
 
-        <!-- Skills section (below fold) -->
-        <div class="skills-row" id="skills-row">
-            <div class="skills-row-inner">
-                <div class="skills-marquee">
-                    <span>Python</span><span>•</span>
-                    <span>Qiskit</span><span>•</span>
-                    <span>PennyLane</span><span>•</span>
-                    <span>Multi-Agent LLM</span><span>•</span>
-                    <span>RAG Pipelines</span><span>•</span>
-                    <span>Scikit-Learn</span><span>•</span>
-                    <span>XGBoost</span><span>•</span>
-                    <span>Google Cloud</span><span>•</span>
-                    <span>Red Hat Linux</span><span>•</span>
-                    <span>JavaScript</span><span>•</span>
-                    <span>React</span><span>•</span>
-                    <span>SQL</span><span>•</span>
-                    <!-- duplicate for seamless loop -->
-                    <span>Python</span><span>•</span>
-                    <span>Qiskit</span><span>•</span>
-                    <span>PennyLane</span><span>•</span>
-                    <span>Multi-Agent LLM</span><span>•</span>
-                    <span>RAG Pipelines</span><span>•</span>
-                    <span>Scikit-Learn</span><span>•</span>
-                    <span>XGBoost</span><span>•</span>
-                    <span>Google Cloud</span><span>•</span>
-                    <span>Red Hat Linux</span><span>•</span>
-                    <span>JavaScript</span><span>•</span>
-                    <span>React</span><span>•</span>
-                    <span>SQL</span><span>•</span>
-                </div>
-            </div>
+        <div class="pillars">
+          <article class="pillar">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>Java</li>
+            </ul>
+          </article>
+          <article class="pillar">
+            <h3>ML, NLP &amp; quantum</h3>
+            <ul class="tags">
+              <li>BERT</li><li>ZFNet</li><li>ELM</li><li>AIOPA</li><li>Scikit-learn</li><li>XGBoost</li><li>TF-IDF</li><li>Naive Bayes</li><li>Qiskit</li><li>PennyLane</li><li>VQE</li><li>BB84</li><li>Grover's search</li><li>QAOA</li>
+            </ul>
+          </article>
+          <article class="pillar">
+            <h3>Generative AI &amp; multi-agent</h3>
+            <ul class="tags">
+              <li>RAG</li><li>LangGraph</li><li>Groq Llama 3.3</li><li>LangChain LCEL</li><li>Vertex AI Studio</li><li>Gemini API</li><li>BART NER</li><li>BLIP image captioning</li><li>Pandas</li><li>NumPy</li>
+            </ul>
+          </article>
+          <article class="pillar">
+            <h3>Backend, frontend, infra &amp; cloud</h3>
+            <ul class="tags">
+              <li>FastAPI</li><li>Next.js 15</li><li>React.js</li><li>Node.js</li><li>Flask</li><li>Django</li><li>Streamlit</li><li>PostgreSQL</li><li>PostGIS</li><li>pgvector</li><li>Redis</li><li>Docker</li><li>AWS</li><li>Google Cloud</li><li>Red Hat Linux · RH134</li><li>Git / GitHub</li><li>PyTest</li>
+            </ul>
+          </article>
+          <article class="pillar education">
+            <h3>Education</h3>
+            <p>B.E. Computer Science Engineering, Saveetha Engineering College, Chennai · 2023–2027</p>
+            <ul class="tags">
+              <li>Machine Learning</li><li>Data Science</li><li>DBMS</li><li>Distributed Systems</li><li>Big Data Handling</li><li>Cloud Infrastructure</li><li>Operating Systems</li>
+            </ul>
+          </article>
         </div>
-    </div>
+      </div>
+    </section>
 
-    <!-- =========== ABOUT PAGE =========== -->
-    <div class="page page-about" id="page-about">
-        <div class="page-inner">
-            <div class="about-layout">
+    <section class="projects" id="projects">
+      <div class="section-intro wrap">
+        <p class="kicker">problems worth engineering</p>
+        <h2 class="display section-title">Featured<br>projects</h2>
+      </div>
 
-                <!-- LEFT: Animated SVG figure -->
-                <div class="about-left">
-                    <div class="about-svg-wrap">
-                        <img src="about-profile.png" class="about-img" alt="Profile" />
-                        <!-- Scroll-drawn line underneath -->
-                        <svg class="about-scroll-line" viewBox="0 0 2 600" preserveAspectRatio="none">
-                            <path d="M1 0 L1 600" class="scroll-line-path" stroke="url(#lineGrad)" stroke-width="2"/>
-                            <defs>
-                                <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="#6366f1"/>
-                                    <stop offset="100%" stop-color="#06b6d4"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                    </div>
-                </div>
-
-                <!-- RIGHT: Bio + Skills -->
-                <div class="about-right">
-                    <div class="about-bio">
-                        <p class="about-desc">
-                            I'm a <strong>final year Computer Science Engineering</strong> student at Saveetha Engineering College, Chennai (2023–2027, CGPA 7.7). My passion lies at the intersection of <strong>AI, quantum computing, Cloud computing, Machine Learning and Data Engineering</strong>.
-                        </p>
-                        <p class="about-desc">
-                            My work spans <strong>multi-agent LLM pipelines</strong>, <strong>risk-aware ML systems</strong>, quantum algorithms (BB84, Grover's, QAOA), and full-stack engineering — always with an eye toward production-level quality.
-                        </p>
-
-                        <div class="about-exp">
-                            <div class="exp-item">
-                                <span class="exp-tag">Experience</span>
-                                <strong>Frontend Trainee — Sri Softwarez, Sivakasi</strong>
-                                <span class="exp-date">June – July 2024</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="about-skills">
-                        <h3 class="skills-title">My Skills</h3>
-                        <div class="skill-bars">
-                            <div class="skill-item">
-                                <div class="skill-header"><span>Python / ML</span><span class="skill-pct">92%</span></div>
-                                <div class="skill-track"><div class="skill-prog" data-w="92"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-header"><span>Multi-Agent LLM / NLP</span><span class="skill-pct">88%</span></div>
-                                <div class="skill-track"><div class="skill-prog" data-w="88"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-header"><span>Quantum Computing (Qiskit)</span><span class="skill-pct">82%</span></div>
-                                <div class="skill-track"><div class="skill-prog" data-w="82"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-header"><span>JavaScript / React / Frontend</span><span class="skill-pct">80%</span></div>
-                                <div class="skill-track"><div class="skill-prog" data-w="80"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-header"><span>Google Cloud / DevOps</span><span class="skill-pct">75%</span></div>
-                                <div class="skill-track"><div class="skill-prog" data-w="75"></div></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
+      <article class="project reveal" style="--panel:#1457b0">
+        <div class="project-tab">Project 01</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>ShoreCast · 2025</p>
+            <h3>ShoreCast</h3>
+            <p class="descriptor">Agentic AI coastal safety and marine intelligence platform.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> Coastal decisions depend on safety alerts, marine weather, and local geography that arrive as separate feeds.</p>
+              <p><strong>Solution</strong> An async multi-agent system on Next.js 15 and FastAPI. LangGraph agents on Groq Llama 3.3 read INCOIS safety alerts and Open-Meteo marine data. PostgreSQL 16 with PostGIS and pgvector holds spatial and semantic memory, Redis covers the hot path, and Docker keeps the stack deployable.</p>
             </div>
+            <ul class="stack">
+              <li>Next.js 15</li><li>FastAPI</li><li>LangGraph</li><li>Groq Llama 3.3</li><li>PostgreSQL 16</li><li>PostGIS</li><li>pgvector</li><li>Redis</li><li>Docker</li>
+            </ul>
+            <a class="repo" href="https://github.com/jeffybrailin/ShoreCast" target="_blank" rel="noopener noreferrer">View repository →</a>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <rect x="28" y="24" width="304" height="212" rx="18" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.45)"/>
+              <path d="M48 150c28-28 48-28 76 0s48 28 76 0 48-28 76 0 36 22 52 8" stroke="#9ad7ff" stroke-width="3"/>
+              <path d="M48 178c30-18 52-8 80 6 28 14 50 8 78-6 24-12 46-8 66 4" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <circle cx="92" cy="86" r="8" fill="#f3c431"/>
+              <circle cx="180" cy="70" r="8" fill="#fff"/>
+              <circle cx="262" cy="96" r="8" fill="#9ad7ff"/>
+              <path d="M92 86h88M180 70l82 26" stroke="rgba(255,255,255,0.7)"/>
+              <text x="48" y="210" fill="rgba(255,255,255,0.8)" font-family="Inter,sans-serif" font-size="13">INCOIS · Open-Meteo · PostGIS</text>
+            </svg>
+          </div>
         </div>
-    </div>
+      </article>
 
-    <!-- =========== PORTFOLIO PAGE =========== -->
-    <div class="page page-portfolio" id="page-portfolio">
-        <div class="page-inner">
-            <div class="port-header">
-                <h2 class="port-title">My Works</h2>
-                <p class="port-sub">Projects in ML, Quantum Computing, AI, and Web Engineering</p>
+      <article class="project reveal" style="--panel:#c4552a">
+        <div class="project-tab">Project 02</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>ArtisanHub</p>
+            <h3>ArtisanHub</h3>
+            <p class="descriptor">Multi-agent RAG for Indian artisans.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> A catalog rarely becomes a product story, a buyer reply, or a way to find suppliers. A generated answer that leaves the catalog is worse than silence.</p>
+              <p><strong>Solution</strong> A privacy-first RAG pipeline in Python. It ingests artisan catalogs and routes across Vertex AI, the Gemini API, and Groq so agents can draft stories, buyer replies, sales collateral, and supplier discovery from retrieved product context.</p>
             </div>
-            <div class="projects-list">
-
-                <div class="proj-item" data-num="01">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-sso">
-                            <div class="gfx-center">SSO</div>
-                            <div class="gfx-orbit o1"><div class="gfx-dot" style="background:#06b6d4"></div></div>
-                            <div class="gfx-orbit o2"><div class="gfx-dot" style="background:#6366f1"></div></div>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">Agentic AI</span>
-                            <span class="proj-tag">Auth</span>
-                            <span class="proj-tag featured">✦ Hackathon Finalist</span>
-                        </div>
-                        <h3 class="proj-name">Agentic SSO System</h3>
-                        <p class="proj-desc">Built at Thiran 2026 Hackathon — an AI-powered Single Sign-On that uses LLM agents for intelligent auth routing, multi-provider federation, and adaptive IAM policies.</p>
-                        <div class="proj-stack">Python · LLM · OAuth2 · JavaScript · IAM</div>
-                        <a href="https://github.com/jeffybrailin/AI-Agentathon---Thiran-2026" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="proj-item" data-num="02">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-agents">
-                            <div class="agent-n n1">🤖</div>
-                            <div class="agent-n n2">📝</div>
-                            <div class="agent-n n3">💬</div>
-                            <div class="agent-n n4">📊</div>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">AI / LLM</span>
-                            <span class="proj-tag">Multi-Agent</span>
-                        </div>
-                        <h3 class="proj-name">Multi-Agent AI for Artisans</h3>
-                        <p class="proj-desc">Orchestrated LLM pipeline generating product storytelling, auto-replies, and sales collateral for Indian local artisans — enabling digital commerce at scale.</p>
-                        <div class="proj-stack">Python · Multi-Agent · LLM · RAG · NLP</div>
-                        <a href="https://github.com/jeffybrailin/ArtisanHub" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="proj-item" data-num="03">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-quantum">
-                            <div class="q-circle"></div>
-                            <div class="q-ring"></div>
-                            <div class="q-label">|ψ⟩</div>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">Quantum</span>
-                            <span class="proj-tag">Cryptography</span>
-                        </div>
-                        <h3 class="proj-name">BB84 Protocol — Qiskit</h3>
-                        <p class="proj-desc">Implemented BB84 quantum key distribution and Grover's search algorithm using Qiskit. Full circuit simulation, measurement, and cryptographic key generation.</p>
-                        <div class="proj-stack">Qiskit · Python · Quantum Circuits · QAOA</div>
-                        <a href="https://github.com/jeffybrailin/AES" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="proj-item" data-num="04">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-fraud">
-                            <div class="fraud-bars-mini">
-                                <div class="fb" style="height:40%"></div>
-                                <div class="fb" style="height:70%"></div>
-                                <div class="fb danger" style="height:95%"></div>
-                                <div class="fb" style="height:50%"></div>
-                                <div class="fb danger" style="height:90%"></div>
-                            </div>
-                            <div class="fraud-label">⚠ FLAGGED</div>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">ML</span>
-                            <span class="proj-tag">FinTech</span>
-                        </div>
-                        <h3 class="proj-name">Fraud / Transaction Risk Detector</h3>
-                        <p class="proj-desc">End-to-end ML prototype that flags suspicious transactions using tabular features and classification. Directly applicable to JP Morgan / Barclays risk systems.</p>
-                        <div class="proj-stack">Python · Scikit-learn · XGBoost · Risk ML</div>
-                        <a href="https://github.com/jeffybrailin" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="proj-item" data-num="05">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-credit">
-                            <svg viewBox="0 0 120 120" width="90" height="90">
-                                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(16,185,129,0.15)" stroke-width="8"/>
-                                <circle cx="60" cy="60" r="50" fill="none" stroke="#10b981" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="75" stroke-linecap="round" transform="rotate(-90 60 60)"/>
-                            </svg>
-                            <span class="score-text">742</span>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">ML</span>
-                            <span class="proj-tag">Finance</span>
-                        </div>
-                        <h3 class="proj-name">Credit Score Prediction Model</h3>
-                        <p class="proj-desc">ML model predicting credit scores from financial history using XGBoost. Feature engineering, model evaluation, and performance optimization across metrics.</p>
-                        <div class="proj-stack">Python · XGBoost · Feature Engineering · Regression</div>
-                        <a href="https://github.com/jeffybrailin" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-                <div class="proj-item" data-num="06">
-                    <div class="proj-visual">
-                        <div class="proj-gfx gfx-chatbot">
-                            <div class="chat-b bot-b">🤖 How can I help?</div>
-                            <div class="chat-b user-b">Track my order</div>
-                            <div class="chat-b bot-b">Order #4821 shipped!</div>
-                        </div>
-                    </div>
-                    <div class="proj-info">
-                        <div class="proj-tags-row">
-                            <span class="proj-tag">AI</span>
-                            <span class="proj-tag">NLP</span>
-                        </div>
-                        <h3 class="proj-name">AI Customer Assistance Bot</h3>
-                        <p class="proj-desc">Intelligent chatbot handling repetitive customer queries with NLP and intent classification. Reduces support overhead and enables 24/7 automated assistance.</p>
-                        <div class="proj-stack">Python · NLP · Intent Classification · Automation</div>
-                        <a href="https://github.com/jeffybrailin" target="_blank" class="proj-link">View Project →</a>
-                    </div>
-                </div>
-
-            </div>
+            <ul class="stack">
+              <li>Python</li><li>Vertex AI</li><li>Gemini API</li><li>Groq</li><li>Multi-agent RAG</li>
+            </ul>
+            <a class="repo" href="https://github.com/jeffybrailin/ArtisanHub" target="_blank" rel="noopener noreferrer">View repository →</a>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <rect x="40" y="48" width="120" height="150" rx="10" fill="rgba(255,255,255,0.14)" stroke="#fff"/>
+              <rect x="120" y="36" width="120" height="164" rx="10" fill="rgba(255,255,255,0.22)" stroke="#fff"/>
+              <rect x="200" y="56" width="120" height="142" rx="10" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.8)"/>
+              <path d="M64 92h72M64 112h60M148 84h70M148 104h54M224 96h72" stroke="#fff" stroke-width="3"/>
+              <circle cx="180" cy="176" r="16" fill="#f3c431"/>
+              <text x="168" y="181" fill="#1c1915" font-family="Inter,sans-serif" font-size="12" font-weight="700">RAG</text>
+            </svg>
+          </div>
         </div>
-    </div>
+      </article>
 
-    <!-- =========== CERTIFICATIONS PAGE =========== -->
-    <div class="page page-certifications" id="page-certifications">
-        <div class="page-inner">
-            <div class="port-header">
-                <h2 class="port-title">Certifications Earned</h2>
-                <p class="port-sub">Validated expertise across Cloud, AI, and Infrastructure</p>
+      <article class="project reveal" style="--panel:#2c2a72">
+        <div class="project-tab">Project 03</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>NLP research · IMDb</p>
+            <h3>BERT–ZFNet–ELM</h3>
+            <p class="descriptor">Sentiment pipeline with AIOPA. 96.98% F1 on IMDb reviews.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> Long reviews need more than one feature family, and an Extreme Learning Machine will not repeat its score unless the optimizer stays stable.</p>
+              <p><strong>Solution</strong> BERT embeddings and ZFNet features feed an Extreme Learning Machine tuned with the Adaptive Improved Orca Optimization Algorithm (AIOPA). On IMDb the pipeline reached 96.98% F1, with 96.25% precision and 97.72% recall.</p>
             </div>
-            <div class="certs-grid">
-
-                <!-- AWS -->
-                <div class="cert-card cert-aws">
-                    <div class="cert-badge">
-                        <div class="cert-logo aws-logo">
-                            <svg viewBox="0 0 80 50" width="80" height="50" xmlns="http://www.w3.org/2000/svg">
-                                <text x="2" y="22" font-family="Arial" font-weight="bold" font-size="16" fill="white">aws</text>
-                                <rect x="38" y="7" width="18" height="18" rx="3" fill="#FF9900"/>
-                                <path d="M42 16 L47 11 L52 16" stroke="white" stroke-width="2" fill="none"/>
-                                <path d="M47 11 L47 21" stroke="white" stroke-width="2"/>
-                                <text x="2" y="38" font-family="Arial" font-size="9" fill="#AAB7C4">certified</text>
-                            </svg>
-                        </div>
-                        <span class="cert-year">2026</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">AWS Certified Cloud Practitioner</h3>
-                        <p class="cert-issuer">Amazon Web Services</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">Cloud</span>
-                            <span class="cert-tag">AWS</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-aws"></div>
-                </div>
-
-                <!-- IBM ML -->
-                <div class="cert-card">
-                    <div class="cert-badge">
-                        <div class="cert-logo ibm-logo">IBM</div>
-                        <span class="cert-year">Aug 2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Machine Learning Professional Certificate</h3>
-                        <p class="cert-issuer">IBM</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">ML</span>
-                            <span class="cert-tag">AI</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow"></div>
-                </div>
-
-                <!-- Microsoft -->
-                <div class="cert-card cert-ms">
-                    <div class="cert-badge">
-                        <div class="cert-logo ms-logo">
-                            <svg viewBox="0 0 24 24" width="32" height="32">
-                                <rect x="0" y="0" width="11" height="11" fill="#F25022"/>
-                                <rect x="13" y="0" width="11" height="11" fill="#7FBA00"/>
-                                <rect x="0" y="13" width="11" height="11" fill="#00A4EF"/>
-                                <rect x="13" y="13" width="11" height="11" fill="#FFB900"/>
-                            </svg>
-                        </div>
-                        <span class="cert-year">Apr 2026</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">AI/ML Professional Certificate</h3>
-                        <p class="cert-issuer">Microsoft</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">AI/ML</span>
-                            <span class="cert-tag">Azure</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-ms"></div>
-                </div>
-
-                <!-- Google Cloud Vertex AI RAG -->
-                <div class="cert-card cert-gcp">
-                    <div class="cert-badge">
-                        <div class="cert-logo gcp-logo">
-                            <svg viewBox="0 0 24 24" width="28" height="28">
-                                <path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893L.04 15.364l.019.048A6.782 6.782 0 0 0 6.699 21h13.3a5.977 5.977 0 0 0 5.02-9.232l-3.474-5.55A9.355 9.355 0 0 0 12.19 2.38z" fill="#4285F4"/>
-                                <circle cx="12" cy="13" r="5" fill="white"/>
-                                <circle cx="12" cy="13" r="3" fill="#4285F4"/>
-                            </svg>
-                        </div>
-                        <span class="cert-year">Oct 2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Multimodal RAG using Vertex AI Gemini API</h3>
-                        <p class="cert-issuer">Google Cloud</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">RAG</span>
-                            <span class="cert-tag">Gemini</span>
-                            <span class="cert-tag">GCP</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-gcp"></div>
-                </div>
-
-                <!-- Google Cloud Vertex AI Studio -->
-                <div class="cert-card cert-gcp">
-                    <div class="cert-badge">
-                        <div class="cert-logo gcp-logo">
-                            <svg viewBox="0 0 24 24" width="28" height="28">
-                                <path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893L.04 15.364l.019.048A6.782 6.782 0 0 0 6.699 21h13.3a5.977 5.977 0 0 0 5.02-9.232l-3.474-5.55A9.355 9.355 0 0 0 12.19 2.38z" fill="#34A853"/>
-                                <circle cx="12" cy="13" r="5" fill="white"/>
-                                <circle cx="12" cy="13" r="3" fill="#34A853"/>
-                            </svg>
-                        </div>
-                        <span class="cert-year">Oct 2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Introduction to Vertex AI Studio</h3>
-                        <p class="cert-issuer">Google Cloud Skills Boost</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">Vertex AI</span>
-                            <span class="cert-tag">GCP</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-gcp"></div>
-                </div>
-
-                <!-- Google Cloud Fundamentals -->
-                <div class="cert-card cert-gcp">
-                    <div class="cert-badge">
-                        <div class="cert-logo gcp-logo">
-                            <svg viewBox="0 0 24 24" width="28" height="28">
-                                <path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893L.04 15.364l.019.048A6.782 6.782 0 0 0 6.699 21h13.3a5.977 5.977 0 0 0 5.02-9.232l-3.474-5.55A9.355 9.355 0 0 0 12.19 2.38z" fill="#FBBC04"/>
-                                <circle cx="12" cy="13" r="5" fill="white"/>
-                                <circle cx="12" cy="13" r="3" fill="#FBBC04"/>
-                            </svg>
-                        </div>
-                        <span class="cert-year">2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Google Cloud Fundamentals: Core Infrastructure</h3>
-                        <p class="cert-issuer">Google Cloud</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">Cloud</span>
-                            <span class="cert-tag">Infrastructure</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-gcp"></div>
-                </div>
-
-                <!-- Red Hat -->
-                <div class="cert-card cert-rh">
-                    <div class="cert-badge">
-                        <div class="cert-logo rh-logo">RH</div>
-                        <span class="cert-year">Oct 2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Red Hat System Administration II (RH134 – RHA) v9.3</h3>
-                        <p class="cert-issuer">Red Hat</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">Linux</span>
-                            <span class="cert-tag">SysAdmin</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-rh"></div>
-                </div>
-
-                <!-- UiPath -->
-                <div class="cert-card cert-uipath">
-                    <div class="cert-badge">
-                        <div class="cert-logo uipath-logo">
-                            <svg viewBox="0 0 60 30" width="60" height="30" xmlns="http://www.w3.org/2000/svg">
-                                <text x="2" y="22" font-family="Arial" font-weight="bold" font-size="13" fill="white">UiPath</text>
-                            </svg>
-                        </div>
-                        <span class="cert-year">2025</span>
-                    </div>
-                    <div class="cert-info">
-                        <h3 class="cert-name">Automation Developer Associate Training</h3>
-                        <p class="cert-issuer">UiPath Academy &amp; ICT Academy</p>
-                        <div class="cert-tags">
-                            <span class="cert-tag">RPA</span>
-                            <span class="cert-tag">Automation</span>
-                        </div>
-                    </div>
-                    <div class="cert-glow cert-glow-uipath"></div>
-                </div>
-
-            </div>
+            <ul class="stack">
+              <li>Python</li><li>BERT</li><li>ZFNet</li><li>ELM</li><li>AIOPA</li><li>NLP</li>
+            </ul>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <rect x="36" y="78" width="78" height="78" rx="12" stroke="#fff" fill="rgba(255,255,255,0.1)"/>
+              <rect x="140" y="64" width="78" height="106" rx="12" stroke="#fff" fill="rgba(255,255,255,0.16)"/>
+              <rect x="246" y="50" width="78" height="134" rx="12" stroke="#f3c431" fill="rgba(243,196,49,0.16)"/>
+              <text x="48" y="122" fill="#fff" font-family="Inter,sans-serif" font-size="13">BERT</text>
+              <text x="152" y="122" fill="#fff" font-family="Inter,sans-serif" font-size="13">ZFNet</text>
+              <text x="266" y="108" fill="#fff" font-family="Inter,sans-serif" font-size="13">ELM</text>
+              <text x="254" y="132" fill="#f3c431" font-family="Inter,sans-serif" font-size="13">AIOPA</text>
+              <text x="36" y="200" fill="#fff" font-family="Inter,sans-serif" font-size="22" font-weight="700">96.98% F1</text>
+              <text x="36" y="224" fill="rgba(255,255,255,0.75)" font-family="Inter,sans-serif" font-size="13">96.25% precision · 97.72% recall</text>
+            </svg>
+          </div>
         </div>
-    </div>
+      </article>
 
-    <!-- =========== CONTACT PAGE =========== -->
-    <div class="page page-contact" id="page-contact">
-        <div class="page-inner">
-            <div class="contact-layout">
-
-                <div class="contact-left">
-                    <h2 class="contact-title">Let's Work<br><em>Together</em></h2>
-                    <div class="contact-typed-wrap">
-                        <span class="contact-typed-prefix">I'm open to </span>
-                        <span class="contact-typed-word" id="contact-typed"></span>
-                        <span class="contact-caret">|</span>
-                    </div>
-                    <div class="contact-info-list">
-                        <a href="mailto:jeffybrailin@gmail.com" class="ci-item">
-                            <span class="ci-icon">📧</span>
-                            <span>jeffybrailin@gmail.com</span>
-                        </a>
-                        <a href="tel:+918072700885" class="ci-item">
-                            <span class="ci-icon">📱</span>
-                            <span>+91 8072700885</span>
-                        </a>
-                        <a href="https://linkedin.com/in/jeffy-brailin" target="_blank" class="ci-item">
-                            <span class="ci-icon">💼</span>
-                            <span>linkedin.com/in/jeffy-brailin</span>
-                        </a>
-                        <div class="ci-item">
-                            <span class="ci-icon">📍</span>
-                            <span>Chennai, India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-right">
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <input type="text" id="name" placeholder="Your Name" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" placeholder="Your Email" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="company" placeholder="Company / Organization">
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-send" id="submit-btn">
-                            <span>Send Message</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                        </button>
-                        <div class="form-success" id="form-success">✅ Sent! I'll be in touch soon.</div>
-                    </form>
-                </div>
-
+      <article class="project reveal" style="--panel:#0f6b4c">
+        <div class="project-tab">Project 04</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>Bharat Score · IBM Datathon</p>
+            <h3>Bharat Score</h3>
+            <p class="descriptor">Multi-channel credit scoring and ML fraud detection.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> A bureau-only score misses people whose creditworthiness shows up in UPI cashflow and stability. A fraud model trained on a bad join learns the wrong person.</p>
+              <p><strong>Solution</strong> For the IBM Datathon I contributed a three-channel architecture: bureau intelligence, UPI cashflow analytics, and stability features. Automated SQL and Python preprocessing feeds XGBoost and scikit-learn fraud classification, with artifacts stored in AWS S3.</p>
             </div>
+            <ul class="stack">
+              <li>Python</li><li>SQL</li><li>XGBoost</li><li>Scikit-learn</li><li>AWS S3</li>
+            </ul>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <rect x="30" y="40" width="86" height="150" rx="12" fill="rgba(255,255,255,0.12)" stroke="#fff"/>
+              <rect x="136" y="40" width="86" height="150" rx="12" fill="rgba(255,255,255,0.12)" stroke="#fff"/>
+              <rect x="242" y="40" width="86" height="150" rx="12" fill="rgba(255,255,255,0.12)" stroke="#fff"/>
+              <text x="44" y="120" fill="#fff" font-family="Inter,sans-serif" font-size="13">Bureau</text>
+              <text x="158" y="120" fill="#fff" font-family="Inter,sans-serif" font-size="13">UPI</text>
+              <text x="254" y="120" fill="#fff" font-family="Inter,sans-serif" font-size="13">Stability</text>
+              <path d="M73 190h214" stroke="#f3c431" stroke-width="2"/>
+              <text x="30" y="230" fill="#fff" font-family="Inter,sans-serif" font-size="16">XGBoost fraud class · AWS S3</text>
+            </svg>
+          </div>
         </div>
-    </div>
+      </article>
 
-</main>
+      <article class="project reveal" style="--panel:#4c3d8f">
+        <div class="project-tab">Project 05</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>Thiran 2026 · Finalist</p>
+            <h3>Agentic SSO &amp; supply chain</h3>
+            <p class="descriptor">Counterfeit verification and adaptive sign-in, built at the Thiran 2026 AI Agentathon.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> Static login rules and paper provenance both fail once a product's history and a user's risk start changing.</p>
+              <p><strong>Solution</strong> LLM agents modernize counterfeit checks with QR-backed supply-chain provenance on Ethereum and Ganache. An agentic single sign-on adjusts OAuth2 and IAM policy as that risk changes.</p>
+            </div>
+            <ul class="stack">
+              <li>Python</li><li>LLM agents</li><li>OAuth2 / IAM</li><li>JavaScript</li><li>Ethereum</li><li>Ganache</li>
+            </ul>
+            <a class="repo" href="https://github.com/jeffybrailin/AI-Agentathon---Thiran-2026" target="_blank" rel="noopener noreferrer">View repository →</a>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <rect x="40" y="46" width="110" height="110" fill="#fff"/>
+              <path d="M52 58h18v18H52zM80 58h10v10H80zM100 58h18v18h-18zM52 86h10v10H52zM78 82h22v22H78zM110 90h8v8h-8zM52 112h18v18H52zM100 116h18v14h-18z" fill="#4c3d8f"/>
+              <rect x="180" y="58" width="64" height="40" rx="8" stroke="#fff"/>
+              <rect x="230" y="96" width="64" height="40" rx="8" stroke="#fff"/>
+              <rect x="180" y="134" width="64" height="40" rx="8" stroke="#f3c431"/>
+              <path d="M150 100h30M244 78v18M212 154h18" stroke="rgba(255,255,255,0.8)"/>
+              <text x="40" y="200" fill="#fff" font-family="Inter,sans-serif" font-size="15">QR provenance · agentic SSO</text>
+              <text x="40" y="224" fill="rgba(255,255,255,0.75)" font-family="Inter,sans-serif" font-size="13">Finalist · Thiran 2026 AI Agentathon</text>
+            </svg>
+          </div>
+        </div>
+      </article>
 
-<!-- Page indicator dots -->
-<div class="page-dots" id="page-dots">
-    <button class="dot active" data-page="home" title="Home"></button>
-    <button class="dot" data-page="about" title="About"></button>
-    <button class="dot" data-page="portfolio" title="Portfolio"></button>
-    <button class="dot" data-page="certifications" title="Certifications"></button>
-    <button class="dot" data-page="contact" title="Contact"></button>
-</div>
+      <article class="project reveal" style="--panel:#12303c">
+        <div class="project-tab">Project 06</div>
+        <div class="project-panel">
+          <div>
+            <p class="eyebrow project-meta"><span class="status-dot" aria-hidden="true"></span>Quantum · VQE &amp; BB84</p>
+            <h3>Hybrid quantum–classical</h3>
+            <p class="descriptor">Materials simulation with VQE, plus BB84 and Grover's search.</p>
+            <div class="frame">
+              <p><strong>Problem</strong> Ground-state energy and quantum key distribution are easy to demo as isolated notebooks, and hard to report honestly when the optimizer and the circuit are not recorded together.</p>
+              <p><strong>Solution</strong> Jordan–Wigner mappings of H2 and LiH feed a Variational Quantum Eigensolver in PennyLane, with COBYLA as the classical optimizer. Separate Qiskit circuits simulate BB84 quantum key distribution and Grover's search.</p>
+            </div>
+            <ul class="stack">
+              <li>Qiskit</li><li>PennyLane</li><li>COBYLA</li><li>VQE</li><li>BB84</li><li>Grover's search</li>
+            </ul>
+            <a class="repo" href="https://github.com/jeffybrailin/Quantum-VQE-Project-Hybrid-Quantum-Classical-Materials-Simulation" target="_blank" rel="noopener noreferrer">View repository →</a>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 360 260" fill="none">
+              <path d="M40 70h280M40 120h280M40 170h280" stroke="rgba(255,255,255,0.35)"/>
+              <rect x="70" y="54" width="36" height="32" rx="4" stroke="#7ee0d6"/>
+              <rect x="150" y="104" width="36" height="32" rx="4" stroke="#f3c431"/>
+              <rect x="230" y="154" width="48" height="32" rx="4" stroke="#fff"/>
+              <circle cx="250" cy="70" r="10" stroke="#7ee0d6"/>
+              <text x="40" y="214" fill="#fff" font-family="Inter,sans-serif" font-size="15">H2 / LiH · Jordan–Wigner · VQE</text>
+              <text x="40" y="236" fill="rgba(255,255,255,0.75)" font-family="Inter,sans-serif" font-size="13">BB84 · Grover · COBYLA</text>
+            </svg>
+          </div>
+        </div>
+      </article>
 
-<!-- Scroll down arrow -->
-<button class="scroll-arrow" id="scroll-arrow" title="Next Section" aria-label="Scroll to next section">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="6 9 12 15 18 9"/>
-    </svg>
-</button>
+      <div class="notes" aria-roledescription="carousel" aria-label="Notes from the build">
+        <div class="notes-head">
+          <p class="kicker">field notes</p>
+          <h2 class="display section-title">Notes from<br>the build</h2>
+        </div>
+        <article class="note is-active">
+          <blockquote>Live alerts and a spatial query do not want the same deadline. Redis sits on the hot path. PostGIS stays the place a coordinate has to be exact, so the agents can answer without guessing the coastline.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#1457b0"></span>
+            <div>
+              <strong>ShoreCast</strong>
+              <span>Jeffy Brailin · 2025</span>
+            </div>
+          </div>
+        </article>
+        <article class="note">
+          <blockquote>A product story is only useful if it comes from that artisan's catalog. Retrieval is the boundary. If a product is not in the index, the agents do not invent it.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#c4552a"></span>
+            <div>
+              <strong>ArtisanHub</strong>
+              <span>Jeffy Brailin</span>
+            </div>
+          </div>
+        </article>
+        <article class="note">
+          <blockquote>The 96.98% F1 was not a classifier swap. AIOPA had to stay stable across the ELM's random hidden layer, or the precision and recall would not repeat on IMDb.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#2c2a72"></span>
+            <div>
+              <strong>BERT–ZFNet–ELM</strong>
+              <span>Jeffy Brailin · 96.98% F1</span>
+            </div>
+          </div>
+        </article>
+        <article class="note">
+          <blockquote>Three channels only help if they describe the same person. The SQL and Python preprocessing had to join bureau records, UPI cashflow, and stability features before XGBoost was allowed to score fraud.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#0f6b4c"></span>
+            <div>
+              <strong>Bharat Score</strong>
+              <span>Jeffy Brailin · IBM Datathon</span>
+            </div>
+          </div>
+        </article>
+        <article class="note">
+          <blockquote>The QR scan and the login policy were one product story. A scan had to resolve to chain provenance, and the agent had to tighten or relax sign-in when the risk changed.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#4c3d8f"></span>
+            <div>
+              <strong>Thiran 2026</strong>
+              <span>Jeffy Brailin · Finalist</span>
+            </div>
+          </div>
+        </article>
+        <article class="note">
+          <blockquote>A VQE energy without the ansatz and the COBYLA budget next to it is just a number. I kept that record for H2 and LiH, and left BB84 and Grover as their own Qiskit circuits.</blockquote>
+          <div class="note-meta">
+            <span class="swatch" style="background:#12303c"></span>
+            <div>
+              <strong>VQE &amp; BB84</strong>
+              <span>Jeffy Brailin</span>
+            </div>
+          </div>
+        </article>
+        <div class="note-controls">
+          <button type="button" data-note="prev" aria-label="Previous note">←</button>
+          <button type="button" class="note-dot is-active" data-index="0" aria-label="ShoreCast note"></button>
+          <button type="button" class="note-dot" data-index="1" aria-label="ArtisanHub note"></button>
+          <button type="button" class="note-dot" data-index="2" aria-label="Sentiment pipeline note"></button>
+          <button type="button" class="note-dot" data-index="3" aria-label="Bharat Score note"></button>
+          <button type="button" class="note-dot" data-index="4" aria-label="Thiran note"></button>
+          <button type="button" class="note-dot" data-index="5" aria-label="Quantum note"></button>
+          <button type="button" data-note="next" aria-label="Next note">→</button>
+        </div>
+      </div>
+    </section>
 
-<script src="main.js"></script>
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="kicker">where it shipped</p>
+          <h2 class="display section-title">Experience</h2>
+        </div>
+        <div class="jobs">
+          <article class="job reveal">
+            <p class="job-index">01</p>
+            <h3>Web Developer Trainee</h3>
+            <p class="where">Sri Softwarez · Sivakasi</p>
+            <p class="when">June 2024 – July 2024</p>
+            <p>Integrated React.js interfaces with backend REST APIs, fetching, parsing, and rendering dynamic JSON payloads in an Agile sprint. I tightened payload handling and the way data moved so API responses rendered faster.</p>
+          </article>
+          <article class="job reveal">
+            <p class="job-index">02</p>
+            <h3>Machine Learning Intern</h3>
+            <p class="where">Brainwave Matrix Solutions · Virtual</p>
+            <p class="when">Internship</p>
+            <p>Built an NLP fake-news classification pipeline in Python: tokenization, stopword removal, TF-IDF vectorization, and Multinomial Naive Bayes. Deployed an interactive Streamlit app for inference.</p>
+            <p><a class="repo" href="https://github.com/jeffybrailin/Brainwave_matrix_intern" target="_blank" rel="noopener noreferrer" style="color:inherit">View repository →</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="certs" id="certifications">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="kicker">on the record</p>
+          <h2 class="display section-title">Certifications</h2>
+        </div>
+        <div class="cert-grid">
+          <article class="cert" style="--accent:#f3c431">
+            <p class="when">Aug 2026</p>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Amazon Web Services</p>
+          </article>
+          <article class="cert" style="--accent:#4c8dff">
+            <p class="when">Apr 2026</p>
+            <h3>AI/ML Professional Certificate</h3>
+            <p>Microsoft</p>
+          </article>
+          <article class="cert" style="--accent:#0f62fe">
+            <p class="when">Aug 2025</p>
+            <h3>Machine Learning Professional Certificate</h3>
+            <p>IBM</p>
+          </article>
+          <article class="cert" style="--accent:#ee0000">
+            <p class="when">Oct 2025</p>
+            <h3>Red Hat System Administration II (RH134) v9.3</h3>
+            <p>Red Hat</p>
+          </article>
+          <article class="cert" style="--accent:#34a853">
+            <p class="when">Oct 2025</p>
+            <h3>Introduction to Vertex AI Studio</h3>
+            <p>Google Cloud Skills Boost</p>
+          </article>
+          <article class="cert" style="--accent:#4285f4">
+            <p class="when">Oct 2025</p>
+            <h3>Multimodal RAG using Vertex AI Gemini API</h3>
+            <p>Google Cloud</p>
+          </article>
+          <article class="cert" style="--accent:#fbbc04">
+            <p class="when">2025</p>
+            <h3>Google Cloud Fundamentals: Core Infrastructure</h3>
+            <p>Google Cloud</p>
+          </article>
+          <article class="cert" style="--accent:#fa4616">
+            <p class="when">2025</p>
+            <h3>Automation Developer Associate Training</h3>
+            <p>UiPath Academy &amp; ICT Academy</p>
+          </article>
+          <article class="cert" style="--accent:#0e7c73">
+            <p class="when">CeNSE · IISc Bangalore</p>
+            <h3>Certificate of Excellence</h3>
+            <p>Semiconductor Fabrication &amp; Characterization · CEPAN, CeNSE, IISc Bangalore</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-panel wrap">
+        <p class="kicker">say hello</p>
+        <h2 class="display section-title">Let's talk</h2>
+        <p class="contact-copy">Hiring for software engineering, AI/ML, full-stack, or cloud? Building a team for an internship, a hackathon, or a research collaboration? Write to me directly.</p>
+        <a class="mail" href="mailto:jeffybrailin@gmail.com">jeffybrailin@gmail.com</a>
+        <div class="contact-links">
+          <a href="tel:+918072700885">+91 8072700885</a>
+          <a href="https://github.com/jeffybrailin" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/jeffy-brailin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://jeffybrailin.github.io/">jeffybrailin.github.io</a>
+          <a href="resume.html">Resume</a>
+        </div>
+      </div>
+      <footer class="footer">
+        <p>© 2026 Jeffy Brailin</p>
+        <p>Chennai, India · open to hybrid, on-site, and remote</p>
+      </footer>
+    </section>
+  </main>
+  <script src="main.js"></script>
 </body>
 </html>
